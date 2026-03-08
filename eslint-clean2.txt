@@ -1,0 +1,14 @@
+E:\SaaS\toolstack\src\app\admin\tools\page.tsx
+  Line 45: Unexpected any. Specify a different type. (@typescript-eslint/no-explicit-any)
+
+E:\SaaS\toolstack\src\components\global-search.tsx
+  Line 42: Unexpected any. Specify a different type. (@typescript-eslint/no-explicit-any)
+  Line 64: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`. (react/no-unescaped-entities)
+  Line 64: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`. (react/no-unescaped-entities)
+
+E:\SaaS\toolstack\src\components\tool-card.tsx
+  Line 7: Unexpected any. Specify a different type. (@typescript-eslint/no-explicit-any)
+
+E:\SaaS\toolstack\src\tools\password-generator.tsx
+  Line 32: Unused eslint-disable directive (no problems were reported from 'react-hooks/exhaustive-deps'). (null)
+  Line 34: React Hook useEffect has a missing dependency: 'generatePassword'. Either include it or remove the dependency array. (react-hooks/exhaustive-deps)

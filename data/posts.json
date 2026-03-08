@@ -1,0 +1,24 @@
+[
+  {
+    "id": "a273ca00-0417-409b-afa8-23acd32b44d3",
+    "slug": "this-is-a-2nd-demo",
+    "title": "This is a 2nd Demo",
+    "content": "Do do nostrud nulla sed occaecat proident commodo commodo ex nostrud elit. Deserunt laboris sed exercitation laboris proident commodo duis aute labore cillum. Sit ad deserunt amet deserunt. Laboris sint nulla sunt amet in veniam nisi ipsum irure eu. Ipsum labore ex adipiscing id cupidatat nisi ea ad.\n\nEa quis commodo anim et in excepteur consequat nisi minim non voluptate. Anim tempor nulla excepteur do fugiat. Anim nostrud enim lorem sit fugiat. Eiusmod lorem eu ullamco esse adipiscing amet labore ullamco officia eu eiusmod. Velit sunt sunt eu duis. Dolor non consectetur nulla minim reprehenderit tempor magna aliquip non. Nulla cupidatat elit proident irure aliquip amet esse.\n\nSint excepteur reprehenderit velit eu. Fugiat aliqua dolore ea proident id voluptate. Sit occaecat sunt nostrud aliquip aliquip nostrud consequat qui. Est cillum laborum aliquip cupidatat sed. Nostrud ut dolore reprehenderit non cupidatat deserunt nulla deserunt. Pariatur sunt ullamco adipiscing anim.",
+    "featuredImage": "/uploads/1772945304798-paratha__3_.jpeg",
+    "galleryImages": [],
+    "publishDate": "2026-03-08T04:48:36.643Z",
+    "status": "published",
+    "excerpt": "This is a 2nd Demo"
+  },
+  {
+    "id": "d673184f-de9c-423b-9d68-1eebf0f3ca2e",
+    "slug": "this-is-a-demo-post",
+    "title": "This is a Demo post",
+    "content": "Do do nostrud nulla sed occaecat proident commodo commodo ex nostrud elit. Deserunt laboris sed exercitation laboris proident commodo duis aute labore cillum. Sit ad deserunt amet deserunt. Laboris sint nulla sunt amet in veniam nisi ipsum irure eu. Ipsum labore ex adipiscing id cupidatat nisi ea ad.\n\nEa quis commodo anim et in excepteur consequat nisi minim non voluptate. Anim tempor nulla excepteur do fugiat. Anim nostrud enim lorem sit fugiat. Eiusmod lorem eu ullamco esse adipiscing amet labore ullamco officia eu eiusmod. Velit sunt sunt eu duis. Dolor non consectetur nulla minim reprehenderit tempor magna aliquip non. Nulla cupidatat elit proident irure aliquip amet esse.\n\nSint excepteur reprehenderit velit eu. Fugiat aliqua dolore ea proident id voluptate. Sit occaecat sunt nostrud aliquip aliquip nostrud consequat qui. Est cillum laborum aliquip cupidatat sed. Nostrud ut dolore reprehenderit non cupidatat deserunt nulla deserunt. Pariatur sunt ullamco adipiscing anim.",
+    "featuredImage": "/uploads/1772943686484-sun-9659.png",
+    "galleryImages": [],
+    "publishDate": "2026-03-08T04:21:53.291Z",
+    "status": "published",
+    "excerpt": "Demo Post"
+  }
+]

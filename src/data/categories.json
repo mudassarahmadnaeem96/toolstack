@@ -1,0 +1,37 @@
+[
+    {
+        "id": "developer-tools",
+        "name": "Developer Tools",
+        "description": "Essential utilities for software developers."
+    },
+    {
+        "id": "text-tools",
+        "name": "Text Tools",
+        "description": "Format, count, and manipulate text."
+    },
+    {
+        "id": "image-tools",
+        "name": "Image Tools",
+        "description": "Resize, compress, and edit images instantly."
+    },
+    {
+        "id": "pdf-tools",
+        "name": "PDF Tools",
+        "description": "Merge, split, and edit PDF files."
+    },
+    {
+        "id": "data-tools",
+        "name": "Data Tools",
+        "description": "Convert and analyze CSV, JSON, and charts."
+    },
+    {
+        "id": "security-tools",
+        "name": "Security Tools",
+        "description": "Generate passwords and check strengths."
+    },
+    {
+        "id": "productivity-tools",
+        "name": "Productivity Tools",
+        "description": "Timers, notepads, and daily useful tools."
+    }
+]

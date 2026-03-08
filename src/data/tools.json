@@ -1,0 +1,282 @@
+[
+    {
+        "id": "json-formatter",
+        "name": "JSON Formatter",
+        "categoryId": "developer-tools",
+        "description": "Format and beautify JSON data.",
+        "icon": "Braces"
+    },
+    {
+        "id": "base64-encode-decode",
+        "name": "Base64 Encode/Decode",
+        "categoryId": "developer-tools",
+        "description": "Easily encode and decode Base64 strings.",
+        "icon": "Binary"
+    },
+    {
+        "id": "json-validator",
+        "name": "JSON Validator",
+        "categoryId": "developer-tools",
+        "description": "Validate JSON syntax and structure.",
+        "icon": "CheckCircle"
+    },
+    {
+        "id": "url-encode-decode",
+        "name": "URL Encode / Decode",
+        "categoryId": "developer-tools",
+        "description": "Encode or decode URL strings safely.",
+        "icon": "Link"
+    },
+    {
+        "id": "regex-tester",
+        "name": "Regex Tester",
+        "categoryId": "developer-tools",
+        "description": "Test regular expressions with highlighting.",
+        "icon": "Terminal"
+    },
+    {
+        "id": "uuid-generator",
+        "name": "UUID Generator",
+        "categoryId": "developer-tools",
+        "description": "Generate unique universally identifiers.",
+        "icon": "Fingerprint"
+    },
+    {
+        "id": "timestamp-converter",
+        "name": "Timestamp Converter",
+        "categoryId": "developer-tools",
+        "description": "Convert Unix timestamps to readable dates.",
+        "icon": "Clock"
+    },
+    {
+        "id": "hash-generator",
+        "name": "Hash Generator",
+        "categoryId": "developer-tools",
+        "description": "Generate MD5, SHA-1, and SHA-256 hashes.",
+        "icon": "Hash"
+    },
+    {
+        "id": "word-counter",
+        "name": "Word Counter",
+        "categoryId": "text-tools",
+        "description": "Count characters, words, and lines instantly.",
+        "icon": "Type"
+    },
+    {
+        "id": "case-converter",
+        "name": "Case Converter",
+        "categoryId": "text-tools",
+        "description": "Convert text casing to uppercase, lowercase, etc.",
+        "icon": "CaseSensitive"
+    },
+    {
+        "id": "remove-duplicate-lines",
+        "name": "Remove Duplicate Lines",
+        "categoryId": "text-tools",
+        "description": "Filter and remove completely identical lines.",
+        "icon": "ListX"
+    },
+    {
+        "id": "sort-lines",
+        "name": "Sort Lines",
+        "categoryId": "text-tools",
+        "description": "Alphabetically sort text lines ascending or descending.",
+        "icon": "ArrowDownAZ"
+    },
+    {
+        "id": "lorem-ipsum-generator",
+        "name": "Lorem Ipsum Generator",
+        "categoryId": "text-tools",
+        "description": "Generate placeholder text paragraphs.",
+        "icon": "AlignLeft"
+    },
+    {
+        "id": "slug-generator",
+        "name": "Slug Generator",
+        "categoryId": "text-tools",
+        "description": "Convert strings into URL-safe slugs.",
+        "icon": "Link2"
+    },
+    {
+        "id": "text-diff-checker",
+        "name": "Text Diff Checker",
+        "categoryId": "text-tools",
+        "description": "Compare differences between two blocks of text.",
+        "icon": "Diff"
+    },
+    {
+        "id": "image-resizer",
+        "name": "Image Resizer",
+        "categoryId": "image-tools",
+        "description": "Resize your images width and height easily.",
+        "icon": "Image"
+    },
+    {
+        "id": "image-compressor",
+        "name": "Image Compressor",
+        "categoryId": "image-tools",
+        "description": "Compress images to save file size.",
+        "icon": "Minimize"
+    },
+    {
+        "id": "image-cropper",
+        "name": "Image Cropper",
+        "categoryId": "image-tools",
+        "description": "Crop areas of an image file.",
+        "icon": "Crop"
+    },
+    {
+        "id": "image-converter",
+        "name": "Image Converter",
+        "categoryId": "image-tools",
+        "description": "Convert images between PNG, JPG, and WEBP.",
+        "icon": "RefreshCw"
+    },
+    {
+        "id": "rotate-flip-image",
+        "name": "Rotate / Flip Image",
+        "categoryId": "image-tools",
+        "description": "Rotate and mirror images.",
+        "icon": "FlipHorizontal"
+    },
+    {
+        "id": "color-palette-extractor",
+        "name": "Color Palette Extractor",
+        "categoryId": "image-tools",
+        "description": "Extract dominant colors from an image.",
+        "icon": "Palette"
+    },
+    {
+        "id": "merge-pdf",
+        "name": "Merge PDF",
+        "categoryId": "pdf-tools",
+        "description": "Combine multiple PDFs into a single file.",
+        "icon": "FilePlus"
+    },
+    {
+        "id": "split-pdf",
+        "name": "Split PDF",
+        "categoryId": "pdf-tools",
+        "description": "Split PDFs into individual ranges.",
+        "icon": "FileMinus"
+    },
+    {
+        "id": "extract-pdf-pages",
+        "name": "Extract PDF Pages",
+        "categoryId": "pdf-tools",
+        "description": "Export specific pages from a PDF.",
+        "icon": "FileSymlink"
+    },
+    {
+        "id": "images-to-pdf",
+        "name": "Images to PDF",
+        "categoryId": "pdf-tools",
+        "description": "Combine multiple images into one PDF.",
+        "icon": "ImagePlus"
+    },
+    {
+        "id": "pdf-to-images",
+        "name": "PDF to Images",
+        "categoryId": "pdf-tools",
+        "description": "Extract pages from a PDF into images.",
+        "icon": "ImageDown"
+    },
+    {
+        "id": "csv-viewer",
+        "name": "CSV Viewer",
+        "categoryId": "data-tools",
+        "description": "Preview and format CSV files.",
+        "icon": "Table"
+    },
+    {
+        "id": "csv-to-json",
+        "name": "CSV to JSON",
+        "categoryId": "data-tools",
+        "description": "Convert CSV data to structured JSON.",
+        "icon": "Database"
+    },
+    {
+        "id": "json-to-csv",
+        "name": "JSON to CSV",
+        "categoryId": "data-tools",
+        "description": "Convert JSON to valid CSV format.",
+        "icon": "DatabaseZap"
+    },
+    {
+        "id": "table-viewer",
+        "name": "Table Viewer",
+        "categoryId": "data-tools",
+        "description": "Paste data and view it in a readable table.",
+        "icon": "LayoutList"
+    },
+    {
+        "id": "chart-generator",
+        "name": "Chart Generator",
+        "categoryId": "data-tools",
+        "description": "Generate charts from CSV data visually.",
+        "icon": "BarChart3"
+    },
+    {
+        "id": "password-generator",
+        "name": "Password Generator",
+        "categoryId": "security-tools",
+        "description": "Create strong and secure random passwords.",
+        "icon": "Key"
+    },
+    {
+        "id": "password-strength-checker",
+        "name": "Password Strength Checker",
+        "categoryId": "security-tools",
+        "description": "Evaluate the strength of your passwords.",
+        "icon": "ShieldCheck"
+    },
+    {
+        "id": "qr-code-generator",
+        "name": "QR Code Generator",
+        "categoryId": "security-tools",
+        "description": "Generate QR codes from text and URLs.",
+        "icon": "QrCode"
+    },
+    {
+        "id": "text-encrypt-decrypt",
+        "name": "Text Encrypt / Decrypt",
+        "categoryId": "security-tools",
+        "description": "Encrypt strings using AES cipher.",
+        "icon": "Lock"
+    },
+    {
+        "id": "pomodoro-timer",
+        "name": "Pomodoro Timer",
+        "categoryId": "productivity-tools",
+        "description": "Increase productivity with a 25-minute timer.",
+        "icon": "Timer"
+    },
+    {
+        "id": "online-notepad",
+        "name": "Online Notepad",
+        "categoryId": "productivity-tools",
+        "description": "Take quick local notes in your browser.",
+        "icon": "StickyNote"
+    },
+    {
+        "id": "to-do-list",
+        "name": "To-Do List",
+        "categoryId": "productivity-tools",
+        "description": "Track tasks natively in your browser.",
+        "icon": "ListTodo"
+    },
+    {
+        "id": "countdown-timer",
+        "name": "Countdown Timer",
+        "categoryId": "productivity-tools",
+        "description": "Set targets and countdown timers.",
+        "icon": "Hourglass"
+    },
+    {
+        "id": "stopwatch",
+        "name": "Stopwatch",
+        "categoryId": "productivity-tools",
+        "description": "Simple and precise online stopwatch.",
+        "icon": "Watch"
+    }
+]

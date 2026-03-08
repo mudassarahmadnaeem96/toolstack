@@ -1,0 +1,86 @@
+E:\SaaS\toolstack\src\app\admin\blog\new\page.tsx
+  Line 93: Unexpected any. Specify a different type. (@typescript-eslint/no-explicit-any)
+
+E:\SaaS\toolstack\src\app\admin\blog\page.tsx
+  Line 3: 'BlogPost' is defined but never used. (@typescript-eslint/no-unused-vars)
+  Line 4: 'FileText' is defined but never used. (@typescript-eslint/no-unused-vars)
+
+E:\SaaS\toolstack\src\app\admin\data\page.tsx
+  Line 42: 'err' is defined but never used. (@typescript-eslint/no-unused-vars)
+
+E:\SaaS\toolstack\src\app\admin\layout.tsx
+  Line 17: Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+E:\SaaS\toolstack\src\app\admin\layout.tsx:17:13
+  15 |         const token = sessionStorage.getItem("admin_token");
+  16 |         if (token === process.env.NEXT_PUBLIC_ADMIN_PASSWORD) {
+> 17 |             setIsAuthenticated(true);
+     |             ^^^^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  18 |         } else if (pathname !== "/admin/login") {
+  19 |             router.push("/admin/login");
+  20 |         } (react-hooks/set-state-in-effect)
+
+E:\SaaS\toolstack\src\app\admin\tools\page.tsx
+  Line 3: 'ToolInfo' is defined but never used. (@typescript-eslint/no-unused-vars)
+  Line 4: 'Wrench' is defined but never used. (@typescript-eslint/no-unused-vars)
+  Line 45: Unexpected any. Specify a different type. (@typescript-eslint/no-explicit-any)
+
+E:\SaaS\toolstack\src\app\categories\page.tsx
+  Line 6: 'ToolCard' is defined but never used. (@typescript-eslint/no-unused-vars)
+
+E:\SaaS\toolstack\src\app\tools\[slug]\page.tsx
+  Line 7: Unexpected any. Specify a different type. (@typescript-eslint/no-explicit-any)
+
+E:\SaaS\toolstack\src\app\tools\[slug]\tool-renderer.tsx
+  Line 10: Unexpected any. Specify a different type. (@typescript-eslint/no-explicit-any)
+  Line 11: Component definition is missing display name (react/display-name)
+  Line 12: Component definition is missing display name (react/display-name)
+  Line 13: Component definition is missing display name (react/display-name)
+  Line 14: Component definition is missing display name (react/display-name)
+  Line 48: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`. (react/no-unescaped-entities)
+
+E:\SaaS\toolstack\src\components\global-search.tsx
+  Line 42: Unexpected any. Specify a different type. (@typescript-eslint/no-explicit-any)
+  Line 64: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`. (react/no-unescaped-entities)
+  Line 64: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`. (react/no-unescaped-entities)
+
+E:\SaaS\toolstack\src\components\tool-card.tsx
+  Line 7: Unexpected any. Specify a different type. (@typescript-eslint/no-explicit-any)
+
+E:\SaaS\toolstack\src\components\tool-workspace.tsx
+  Line 4: 'Copy' is defined but never used. (@typescript-eslint/no-unused-vars)
+  Line 4: 'Download' is defined but never used. (@typescript-eslint/no-unused-vars)
+  Line 4: 'Trash2' is defined but never used. (@typescript-eslint/no-unused-vars)
+  Line 4: 'Maximize' is defined but never used. (@typescript-eslint/no-unused-vars)
+
+E:\SaaS\toolstack\src\tools\base64-encode-decode.tsx
+  Line 28: 'err' is defined but never used. (@typescript-eslint/no-unused-vars)
+
+E:\SaaS\toolstack\src\tools\json-formatter.tsx
+  Line 25: Unexpected any. Specify a different type. (@typescript-eslint/no-explicit-any)
+
+E:\SaaS\toolstack\src\tools\password-generator.tsx
+  Line 5: 'Key' is defined but never used. (@typescript-eslint/no-unused-vars)
+  Line 32: Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+E:\SaaS\toolstack\src\tools\password-generator.tsx:32:9
+  30 |
+  31 |     useEffect(() => {
+> 32 |         generatePassword();
+     |         ^^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  33 |     }, [length, includeUppercase, includeNumbers, includeSymbols]);
+  34 |
+  35 |     const handleCopy = () => { (react-hooks/set-state-in-effect)
+  Line 33: React Hook useEffect has a missing dependency: 'generatePassword'. Either include it or remove the dependency array. (react-hooks/exhaustive-deps)
